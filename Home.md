@@ -3,5 +3,5 @@
 Announcement: [Glossary of the JavaScript Tutorial](https://github.com/xitu/javascript-tutorial-zh/wiki/Glossary-of-the-JavaScript-Tutorial)
 
 
-**You can join the Telegram Group Here: https://t.me/joinchat/KNc5FBE6dRgR9PyxiZdlGQ**(to communicate with author and translaters.)
+**You can join the Telegram Group Here: https://t.me/joinchat/KNc5FBE6dRgR9PyxiZdlGQ** (to communicate with author and translaters.)
 

@@ -27,11 +27,11 @@
 
 ### 翻译规范
 
-本教程欢迎大家随时提交错误修改，译文提升等相关的 PR。提交翻译时，请按照本项目术语表进行术语翻译。
+1. 本教程欢迎大家随时提交错误修改，译文提升等相关的 PR。提交翻译时，请按照本项目术语表进行术语翻译。
 
-详见：[本教程「英文－中文」术语对照表](https://github.com/javascript-tutorial/zh.javascript.info/wiki/%5B%E8%8B%B1%E6%96%87%EF%BC%8D%E4%B8%AD%E6%96%87%5D-%E6%9C%AF%E8%AF%AD%E5%AF%B9%E7%85%A7%E8%A1%A8)
+2. 术语表详见：[本教程「英文－中文」术语对照表](https://github.com/javascript-tutorial/zh.javascript.info/wiki/%5B%E8%8B%B1%E6%96%87%EF%BC%8D%E4%B8%AD%E6%96%87%5D-%E6%9C%AF%E8%AF%AD%E5%AF%B9%E7%85%A7%E8%A1%A8)
 
-其他项目贡献相关注意事项请见 👉 [README 中的贡献指南](https://github.com/javascript-tutorial/zh.javascript.info#%E8%B4%A1%E7%8C%AE%E6%8C%87%E5%8D%97)。
+3. 其他项目贡献相关注意事项请见 👉 [README 中的贡献指南](https://github.com/javascript-tutorial/zh.javascript.info#%E8%B4%A1%E7%8C%AE%E6%8C%87%E5%8D%97)。
 
 
 ---

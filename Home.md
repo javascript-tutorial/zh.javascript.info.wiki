@@ -13,7 +13,9 @@
 > TODO：计划通过 CI 自动定期完成上述文件更新和任务发布等工作，定期基于 [en-comparison](https://github.com/javascript-tutorial/zh.javascript.info/tree/en-comparison) 开新分支，并通过 PR 把上游英文更新提交至本项目，管理员定期 Review 并修改这个 PR 的内容，即可便捷地完成教程更新。
 
 
-### 贡献者自主提交教程上游更新 PR 时，管理员的注意事项
+### 管理员注意事项
+
+#### 贡献者自主提交教程上游更新 PR 时
 
 当有贡献者向本项目提交 PR 时，管理员应该注意，该 PR 是属于已有教程翻译中的笔误或者表述上的提升，还是基于上游英文版教程的内容更新：
 

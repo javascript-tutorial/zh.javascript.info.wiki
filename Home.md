@@ -1,15 +1,7 @@
 本项目 WIKI 用于记录项目维护和管理相关的重要事项。
 
-## 翻译规范
 
-本教程欢迎大家随时提交错误修改，译文提升等相关的 PR。提交翻译时，请按照本项目术语表进行术语翻译。
-
-详见：[本教程「英文－中文」术语对照表](https://github.com/javascript-tutorial/zh.javascript.info/wiki/%5B%E8%8B%B1%E6%96%87%EF%BC%8D%E4%B8%AD%E6%96%87%5D-%E6%9C%AF%E8%AF%AD%E5%AF%B9%E7%85%A7%E8%A1%A8)
-
-其他项目贡献相关注意事项请见 👉 [README 中的贡献指南](https://github.com/javascript-tutorial/zh.javascript.info#%E8%B4%A1%E7%8C%AE%E6%8C%87%E5%8D%97)。
-
-
-## 本项目如何进行教程的后续更新
+### 如何进行此教程的后续更新
 
 1. 目前教程中文版文件所对应的英文版文件存储于 [en-comparison](https://github.com/javascript-tutorial/zh.javascript.info/tree/en-comparison) 分支；
 2. 管理员定期基于 [en-comparison](https://github.com/javascript-tutorial/zh.javascript.info/tree/en-comparison) 分支新开一个分支，然后把上游最新的英文文件 commit 到新开的分支；
@@ -21,7 +13,7 @@
 > TODO：计划通过 CI 自动定期完成上述文件更新和任务发布等工作，定期基于 [en-comparison](https://github.com/javascript-tutorial/zh.javascript.info/tree/en-comparison) 开新分支，并通过 PR 把上游英文更新提交至本项目，管理员定期 Review 并修改这个 PR 的内容，即可便捷地完成教程更新。
 
 
-## 贡献者自主提交教程上游更新时，管理员的注意事项
+### 贡献者自主提交教程上游更新 PR 时，管理员的注意事项
 
 当有贡献者向本项目提交 PR 时，管理员应该注意，该 PR 是属于已有教程翻译中的笔误或者表述上的提升，还是基于上游英文版教程的内容更新：
 
@@ -31,6 +23,16 @@
     - 在将贡献者提交的 PR 合并到 `master` 分支的同时，将管理员刚提交的 PR 合并到 [en-comparison](https://github.com/javascript-tutorial/zh.javascript.info/tree/en-comparison) 分支。
 
 至此，更新和审核流程结束。
+
+
+### 翻译规范
+
+本教程欢迎大家随时提交错误修改，译文提升等相关的 PR。提交翻译时，请按照本项目术语表进行术语翻译。
+
+详见：[本教程「英文－中文」术语对照表](https://github.com/javascript-tutorial/zh.javascript.info/wiki/%5B%E8%8B%B1%E6%96%87%EF%BC%8D%E4%B8%AD%E6%96%87%5D-%E6%9C%AF%E8%AF%AD%E5%AF%B9%E7%85%A7%E8%A1%A8)
+
+其他项目贡献相关注意事项请见 👉 [README 中的贡献指南](https://github.com/javascript-tutorial/zh.javascript.info#%E8%B4%A1%E7%8C%AE%E6%8C%87%E5%8D%97)。
+
 
 ---
 

@@ -36,6 +36,11 @@
 3. 其他项目贡献相关注意事项请见 👉 [README 中的贡献指南](https://github.com/javascript-tutorial/zh.javascript.info#%E8%B4%A1%E7%8C%AE%E6%8C%87%E5%8D%97)。
 
 
+### TODO
+
+1. 将教程中的翻译「内置」和「内建」统一为「内建」；
+2. 将翻译中的「way」和「method」区分开。「method」统一翻译成「方法」。「way」首选翻译为「方式」，其次为「方法」，根据语境进行选择。
+
 ---
 
 如有任何疑问，请通过 issue 进行提问，一般在 24 小时内就会得到管理员团队的回复 ❤️ 
